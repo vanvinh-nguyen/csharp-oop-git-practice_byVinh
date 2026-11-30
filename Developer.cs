@@ -16,7 +16,7 @@ namespace HRManagement
 
         public double CalculateDevSalary()
         {
-            return BaseSalary + (OvertimeHours * 150000);
+            return BaseSalary + (OvertimeHours * 200000);
         }
 
         public void DisplayDevInfo()
