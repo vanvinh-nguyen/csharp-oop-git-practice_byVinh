@@ -8,11 +8,7 @@ namespace HRManagement
         static void Main(string[] args)
         {
             Console.OutputEncoding = System.Text.Encoding.UTF8;
-<<<<<<< HEAD
-            Console.WriteLine("=== HỆ THỐNG QUẢN LÝ NHÂN SỰ CÔNG TY TECHSHARE ===");
-=======
             Console.WriteLine("=== PHẦN MỀM QUẢN LÝ NHÂN SỰ ENTERPRISE ===");
->>>>>>> feature/update-title-2
 
             Developer dev1 = new Developer("DEV01", "Nguyễn Văn An", 15000000, "C#", 10);
             Tester qc1 = new Tester("QC01", "Trần Thị Bình", 12000000, 25);

@@ -14,7 +14,7 @@ namespace HRManagement
 
         public double CalculateTesterSalary()
         {
-            return BaseSalary + (BugsFound * 50000);
+            return BaseSalary + (BugsFound * 80000);
         }
 
         public void DisplayTesterInfo()
