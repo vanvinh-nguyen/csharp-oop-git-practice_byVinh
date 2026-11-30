@@ -1,0 +1,20 @@
+using System;
+using System.Collections.Generic;
+
+namespace HRManagement
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            Console.WriteLine("=== HỆ THỐNG QUẢN LÝ NHÂN SỰ IT ===");
+
+            Developer dev1 = new Developer("DEV01", "Nguyễn Văn An", 15000000, "C#", 10);
+            Tester qc1 = new Tester("QC01", "Trần Thị Bình", 12000000, 25);
+
+            dev1.DisplayDevInfo();
+            qc1.DisplayTesterInfo();
+        }
+    }
+}
