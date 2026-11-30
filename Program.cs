@@ -17,7 +17,6 @@ namespace HRManagement
             dev1.DisplayDevInfo();
             qc1.DisplayTesterInfo();
             ba1.DisplayBAInfo();
-            Console.WriteLine("Kết thúc chương trình.");
         }
     }
 }
