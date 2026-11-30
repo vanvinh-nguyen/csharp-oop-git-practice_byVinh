@@ -12,9 +12,11 @@ namespace HRManagement
 
             Developer dev1 = new Developer("DEV01", "Nguyễn Văn An", 15000000, "C#", 10);
             Tester qc1 = new Tester("QC01", "Trần Thị Bình", 12000000, 25);
+            BusinessAnalyst ba1 = new BusinessAnalyst("BA01", "Lê Minh Châu", 14000000, 8);
 
             dev1.DisplayDevInfo();
             qc1.DisplayTesterInfo();
+            ba1.DisplayBAInfo();
         }
     }
 }
